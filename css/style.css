@@ -52,7 +52,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 800; }
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
 /* links in running text need more than colour to stand out */
-p a, .newsletter label a { text-decoration: underline; text-underline-offset: 2px; }
+p a, .newsletter p a { text-decoration: underline; text-underline-offset: 2px; }
 
 .visually-hidden {
   position: absolute !important; width: 1px; height: 1px; overflow: hidden;
@@ -401,7 +401,10 @@ p a, .newsletter label a { text-decoration: underline; text-underline-offset: 2p
   border-top: 1px solid var(--rule-soft);
 }
 .newsletter { display: flex; flex-wrap: wrap; align-items: center; align-content: start; gap: 6px 10px; }
-.newsletter-row { display: flex; gap: 6px; }
+.newsletter-intro { margin: 0; }
+.newsletter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.newsletter-row label { flex-basis: 100%; }
+.newsletter-privacy { flex-basis: 100%; margin: 0; font-size: .85em; }
 .newsletter input[type="email"] {
   width: 15rem; min-width: 0;
   font: inherit;
